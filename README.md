@@ -1,4 +1,7 @@
 # primeira-prova-
+<img width="635" height="356" alt="provanicolas resultado" src="https://github.com/user-attachments/assets/691d26de-f02c-48fe-b06f-d1c0d054e33a" />
+
+
 A) Como a imagem original mudou após a aplicação de cada filtro?
 
 Após a aplicação do filtro de média, a imagem ficou mais suavizada e com menos detalhes, pois o filtro realiza uma média dos pixels vizinhos. Isso reduz ruídos, porém pode deixar a imagem um pouco borrada.
